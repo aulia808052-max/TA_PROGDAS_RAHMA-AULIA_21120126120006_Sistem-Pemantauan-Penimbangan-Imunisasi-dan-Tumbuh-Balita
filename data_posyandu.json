@@ -1,0 +1,132 @@
+[
+  {
+    "nama": "Kiyano",
+    "jenis_kelamin": "Laki-laki",
+    "lahir": "2023-10-10",
+    "orang_tua": "Ibu Sita",
+    "penimbangan": [
+      {
+        "tanggal": "2026-10-28",
+        "berat": 12.0,
+        "tinggi": 90.0
+      },
+      {
+        "tanggal": "2026-11-28",
+        "berat": 12.5,
+        "tinggi": 91.0
+      }
+    ],
+    "imunisasi": [
+      {
+        "tanggal": "2026-11-28",
+        "vaksin": "HB-0"
+      }
+    ]
+  },
+  {
+    "nama": "Monica",
+    "jenis_kelamin": "Perempuan",
+    "lahir": "2022-03-25",
+    "orang_tua": "Ibu Ti",
+    "penimbangan": [
+      {
+        "tanggal": "2022-04-30",
+        "berat": 6.0,
+        "tinggi": 50.0
+      },
+      {
+        "tanggal": "2022-05-30",
+        "berat": 6.5,
+        "tinggi": 51.0
+      },
+      {
+        "tanggal": "2022-06-30",
+        "berat": 7.0,
+        "tinggi": 53.0
+      },
+      {
+        "tanggal": "2022-07-30",
+        "berat": 7.0,
+        "tinggi": 54.0
+      },
+      {
+        "tanggal": "2022-08-30",
+        "berat": 7.8,
+        "tinggi": 54.5
+      },
+      {
+        "tanggal": "2022-09-30",
+        "berat": 7.6,
+        "tinggi": 54.5
+      }
+    ],
+    "imunisasi": [
+      {
+        "tanggal": "2022-03-30",
+        "vaksin": "Polio 1"
+      },
+      {
+        "tanggal": "2022-04-30",
+        "vaksin": "HB-0"
+      },
+      {
+        "tanggal": "2022-04-30",
+        "vaksin": "DPT-HB-Hib 1"
+      },
+      {
+        "tanggal": "2022-05-30",
+        "vaksin": "BCG"
+      },
+      {
+        "tanggal": "2022-05-30",
+        "vaksin": "Polio 2"
+      },
+      {
+        "tanggal": "2022-06-30",
+        "vaksin": "DPT-HB-Hib 2"
+      },
+      {
+        "tanggal": "2022-07-30",
+        "vaksin": "Polio 3"
+      },
+      {
+        "tanggal": "2022-08-30",
+        "vaksin": "DPT-HB-Hib 3"
+      },
+      {
+        "tanggal": "2022-09-30",
+        "vaksin": "Polio 4"
+      },
+      {
+        "tanggal": "2022-10-30",
+        "vaksin": "IPV"
+      },
+      {
+        "tanggal": "2023-10-30",
+        "vaksin": "Campak-Rubella"
+      }
+    ]
+  },
+  {
+    "nama": "Lia",
+    "jenis_kelamin": "Perempuan",
+    "lahir": "2024-10-11",
+    "orang_tua": "Ibu Ika",
+    "penimbangan": [
+      {
+        "tanggal": "2026-11-30",
+        "berat": 15.0,
+        "tinggi": 50.0
+      }
+    ],
+    "imunisasi": []
+  },
+  {
+    "nama": "Dika",
+    "jenis_kelamin": "Laki-laki",
+    "lahir": "2024-10-11",
+    "orang_tua": "Ibu Ika",
+    "penimbangan": [],
+    "imunisasi": []
+  }
+]
